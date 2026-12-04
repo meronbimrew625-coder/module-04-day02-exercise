@@ -1,0 +1,16 @@
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\bin\Debug\net8.0\AddisEats.Exercises.exe
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\bin\Debug\net8.0\AddisEats.Exercises.deps.json
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\bin\Debug\net8.0\AddisEats.Exercises.runtimeconfig.json
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\bin\Debug\net8.0\AddisEats.Exercises.runtimeconfig.dev.json
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\bin\Debug\net8.0\AddisEats.Exercises.dll
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\bin\Debug\net8.0\AddisEats.Exercises.pdb
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\obj\Debug\net8.0\AddisEats.Exercises.GeneratedMSBuildEditorConfig.editorconfig
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\obj\Debug\net8.0\AddisEats.Exercises.AssemblyInfoInputs.cache
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\obj\Debug\net8.0\AddisEats.Exercises.AssemblyInfo.cs
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\obj\Debug\net8.0\AddisEats.Exercises.csproj.CoreCompileInputs.cache
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\obj\Debug\net8.0\AddisEats.Exercises.dll
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\obj\Debug\net8.0\refint\AddisEats.Exercises.dll
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\obj\Debug\net8.0\AddisEats.Exercises.pdb
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\obj\Debug\net8.0\AddisEats.Exercises.genruntimeconfig.cache
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\obj\Debug\net8.0\ref\AddisEats.Exercises.dll
+M:\IBT\module-04\AddisEats.Exercises\AddisEats.Exercises\obj\Debug\net8.0\AddisEat.06FDF143.Up2Date
